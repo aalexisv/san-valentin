@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>San Valentín 💖</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- PANTALLA INICIAL -->
+<div class="card" id="pregunta">
+    <h2>¿Quieres ser mi San Valentín? 💖</h2>
+    <button id="si">Sí</button>
+    <button id="no">No</button>
+</div>
+
+<!-- PANTALLA FINAL -->
+<div class="card hidden" id="final">
+    <h2>TE AMOOOOOOO ❤️</h2>
+
+    <p id="contador"></p>
+
+    <p class="frase">
+        Gracias por hacer mi vida más bonita.<br>
+        Conocerte fue lo mejor que me pudo haber pasado en la vida. ❤️<br>
+        Quiero que seas mi 14 de febrero todos los años de mi vida. ❤️<br>
+        Te amo con todo mi corazón ❤️
+    </p>
+
+    <div id="galeria">
+        <img id="foto" src="img/foto1.jpg">
+        <p id="fraseFoto"></p>
+    </div>
+
+    <!-- BOTÓN CARTA -->
+    <button onclick="irACarta()" style="
+        margin-top:20px;
+        background:#ff4d6d;
+        color:white;
+        padding:12px 20px;
+        border:none;
+        border-radius:10px;
+        font-size:16px;
+        cursor:pointer;
+    ">
+        💌 Abrir carta
+    </button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

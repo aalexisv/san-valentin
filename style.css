@@ -1,0 +1,109 @@
+body{
+    margin:0;
+    height:100vh;
+    background: linear-gradient(135deg,#ff5fa2,#ffb3d9);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial;
+    overflow:hidden;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    width:330px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+    z-index:2;
+}
+
+button{
+    padding:10px 20px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover{
+    transform: scale(1.05);
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+#si{ 
+    background:#ff4081; 
+    color:white; 
+}
+
+#no{ 
+    background:#ccc; 
+    position:absolute; 
+}
+
+.hidden{ 
+    display:none; 
+}
+
+.frase{
+    margin-top:15px;
+    font-size:15px;
+    line-height:1.5;
+}
+
+/* GALERÍA */
+#galeria img{
+    width:230px;
+    border-radius:15px;
+    margin-top:15px;
+}
+
+#fraseFoto{
+    font-size:14px;
+    margin-top:10px;
+    color:#555;
+}
+
+/* BOTÓN CARTA */
+#btnCarta{
+    background:#ff4d6d;
+    color:white;
+    font-size:16px;
+    margin-top:20px;
+}
+
+/* MENSAJE DE BLOQUEO */
+#mensajeCarta{
+    margin-top:10px;
+    font-size:14px;
+    color:#ff4081;
+}
+
+/* CUENTA REGRESIVA */
+#cuentaRegresiva{
+    margin-top:10px;
+    font-size:14px;
+    color:#444;
+}
+
+/* CORAZONES */
+.heart{
+    position:absolute;
+    font-size:20px;
+    animation: float 5s linear infinite;
+    z-index:1;
+}
+
+@keyframes float{
+    from{ 
+        transform:translateY(100vh); 
+        opacity:1; 
+    }
+    to{ 
+        transform:translateY(-10vh); 
+        opacity:0; 
+    }
+}
